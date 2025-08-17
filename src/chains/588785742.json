@@ -31,5 +31,8 @@
     },
     "website": "https://amichain.org/",
     "chainId": 588785742,
-    "icon": "588785741.svg"
+    "icon": "588785741.svg",
+        "faucets": [
+        "https://app.ami.finance/"
+    ]
 }
