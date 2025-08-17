@@ -1,39 +1,41 @@
 {
     "chainId": 1001,
-    "name": "Kaia Kairos Testnet",
+    "name": "Martian Chain",
     "rpc": [
-        "https://public-en-kairos.node.kaia.io",
-        "https://1001.rpc.thirdweb.com/${THIRDWEB_API_KEY}",
-        "https://public-en.kairos.node.kaia.io"
+        "rpc1.martianchain.com",
+        "rpc2.martianchain.com",
+        "rpc3.martianchain.com",
+        "rpc4.martianchain.com",
+        "rpc5.martianchain.com"
     ],
-    "ws": [],
+    "ws": [ "rpc-ws1.martianchain.com",
+            "rpc-ws2.martianchain.com",
+         "rpc-ws3.martianchain.com",
+        "rpc-ws4.martianchain.com",
+        "rpc-ws5.martianchain.com"
+    ],
     "explorers": [
         {
-            "name": "Kaiascope",
-            "url": "https://kairos.kaiascope.com"
+            "name": "Subnets Explorer",
+            "url": "https://subnets.avax.network/subnets/28aQXYENwytzxEwyYMZDtGjpUmP67eWkyoHdGGyid6gEACeg9x"
         },
         {
-            "name": "Kaiascan",
-            "url": "https://kairos.kaiascan.io"
+            "name": "Routescan",
+            "url": "https://devnet.routescan.io/?rpc=https://rpc1.martianchain.com"
         },
         {
-            "name": "Klaytnscope",
-            "url": "https://baobab.klaytnscope.com"
-        },
-        {
-            "name": "Klaytnfinder",
-            "url": "https://baobab.klaytnfinder.io"
+            "name": "ErolExplorer",
+            "url": "https://explorer.martianchain.com"
         }
     ],
     "nativeCurrency": {
-        "name": "KAIA",
-        "symbol": "KLAY",
+        "name": "Erol Musk",
+        "symbol": "EROL",
         "decimals": 18
     },
-    "website": "https://kaia.io/",
-    "icon": null,
-    "testnet": true,
+    "website": "https://martianchain.com",
+    "icon": "1001.svg",
     "faucets": [
-        "https://faucet.kaia.io"
+        "https://app.ami.finance/"
     ]
 }
