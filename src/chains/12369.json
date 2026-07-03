@@ -1,1 +1,23 @@
-
+{
+    "chainId": 12369,
+    "name": "Calyra",
+    "rpc": [
+        "https://mainnet.calyra.cloud/evm"
+    ],
+    "ws": [
+        "wss://mainnet.calyra.cloud/wss"
+    ],
+    "explorers": [
+        {
+            "name": "calyrascan",
+            "url": "https://calyrascan.xyz"
+        }
+    ],
+    "nativeCurrency": {
+        "name": "Calyra",
+        "symbol": "CLY",
+        "decimals": 18
+    },
+    "website": "https://calyrascan.xyz",
+    "icon": null
+}
